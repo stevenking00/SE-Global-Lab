@@ -1,0 +1,25 @@
+{
+  "routing_rules": {
+    "build": "action",
+    "create": "action",
+    "what": "query",
+    "why": "query",
+    "run": "command",
+    "execute": "command",
+    "system": "system"
+  },
+  "intent_map": {
+    "action": "STRUCTURE_REQUEST",
+    "query": "INFORMATION_REQUEST",
+    "command": "EXECUTION_REQUEST",
+    "system": "SYSTEM_LEVEL_INTENT",
+    "default": "UNDEFINED_INTENT"
+  },
+  "execution_map": {
+    "STRUCTURE_REQUEST": "ACTION::BUILD_PIPELINE",
+    "INFORMATION_REQUEST": "QUERY::ANALYZE_CONTEXT",
+    "EXECUTION_REQUEST": "COMMAND::RUN_TASK",
+    "SYSTEM_LEVEL_INTENT": "SYSTEM::OVERRIDE_MODE",
+    "UNDEFINED_INTENT": "NOOP"
+  }
+}
